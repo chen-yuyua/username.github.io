@@ -973,7 +973,7 @@
                                 paidStatus,
                                 order.name,
                                 order.meal,
-                                `${order.price.toFixed(2)}`,
+                                Number(order.price),
                                 dateTimeString,
                                 order.note || ''
                             ]], { origin: -1 });
